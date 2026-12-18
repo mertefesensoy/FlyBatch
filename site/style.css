@@ -124,3 +124,25 @@ h2 { font-size: 1.7rem; margin: 0 0 1rem; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.skip-link {
+  position: fixed;
+  z-index: 9999;
+  top: 0.75rem;
+  left: 0.75rem;
+  max-width: calc(100% - 1.5rem);
+  box-sizing: border-box;
+  padding: 0.75rem 1rem;
+  background: #152438;
+  color: #fff;
+  border-radius: 0.5rem;
+  transform: translateY(calc(-100% - 1rem));
+}
+
+.skip-link:focus {
+  transform: none;
+  outline: 3px solid #152438;
+  outline-offset: 2px;
+}
+
+main#top { scroll-margin-top: 6rem; }
